@@ -13,7 +13,7 @@
     "@react-native-async-storage/async-storage": "^2.1.2",
     "lottie-react-native": "^7.2.2",
     "react": "19.0.0",
-    "react-native": "0.78.2",
+    "react-native": "0.89.1",
     "react-native-reanimated": "^3.17.3",
     "react-native-sensors": "^7.3.6",
     "react-native-svg": "^15.11.2",
@@ -23,7 +23,7 @@
     "react-wavify": "^1.11.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.25.2",
+    "@babel/core": "^7.29.21",
     "@babel/preset-env": "^7.25.3",
     "@babel/runtime": "^7.25.0",
     "@react-native-community/cli": "15.0.1",
@@ -31,7 +31,7 @@
     "@react-native-community/cli-platform-ios": "15.0.1",
     "@react-native/babel-preset": "0.78.2",
     "@react-native/eslint-config": "0.78.2",
-    "@react-native/metro-config": "0.78.2",
+    "@react-native/metro-config": "0.89.1",
     "@react-native/typescript-config": "0.78.2",
     "@types/jest": "^29.5.13",
     "@types/react": "^19.0.0",
