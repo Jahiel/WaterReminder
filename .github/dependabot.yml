@@ -1,0 +1,7 @@
+# npm version updates are left out: React Native releases pin compatible versions.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
